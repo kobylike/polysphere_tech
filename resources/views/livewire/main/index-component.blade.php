@@ -3,7 +3,7 @@
     <section class="banner-section p-relative fix">
         <div class="swiper banner-active">
             <div class="swiper-wrapper">
-                <!-- Slide 1 (the LCP slide: no reveal delay) -->
+                <!-- Slide 1 (the LCP slide: no reveal delay) — the ONLY h1 on the page -->
                 <div class="swiper-slide">
                     <div wire:ignore class="banner-main"
                         style="background-image: url('{{ asset('assets/main/imgs/banner/banner-1.jpg') }}');">
@@ -43,7 +43,7 @@
                             style="background-image: url('{{ asset('assets/main/imgs/shapes/shape-5.png') }}');"></div>
                     </div>
                 </div>
-                <!-- Slide 2 -->
+                <!-- Slide 2 (h2 so the page keeps a single h1) -->
                 <div class="swiper-slide">
                     <div wire:ignore class="banner-main"
                         style="background-image: url('{{ asset('assets/main/imgs/banner/banner-2.jpg') }}');">
@@ -51,7 +51,7 @@
                             <div class="banner-area p-relative z-3 wow img-custom-anim-left animated"
                                 data-wow-delay="500ms">
                                 <span class="p-relative banner-sub-title">DIGITAL TRANSFORMATION</span>
-                                <h1 class="banner-title">Modernise Your Business with Confidence</h1>
+                                <h2 class="banner-title">Modernise Your Business with Confidence</h2>
                                 <p class="banner-text">From legacy migration to AI‑driven automation – we guide you
                                     through every step of your digital evolution.</p>
                                 <div class="banner-btn-area">
@@ -83,7 +83,7 @@
                             style="background-image: url('{{ asset('assets/main/imgs/shapes/shape-5.png') }}');"></div>
                     </div>
                 </div>
-                <!-- Slide 3 -->
+                <!-- Slide 3 (h2 so the page keeps a single h1) -->
                 <div class="swiper-slide">
                     <div wire:ignore class="banner-main"
                         style="background-image: url('{{ asset('assets/main/imgs/banner/banner-3.jpg') }}');">
@@ -91,7 +91,7 @@
                             <div class="banner-area p-relative z-3 wow img-custom-anim-left animated"
                                 data-wow-delay="500ms">
                                 <span class="p-relative banner-sub-title">FUTURE‑READY INFRASTRUCTURE</span>
-                                <h1 class="banner-title">Cloud & Cyber – When You’re Ready</h1>
+                                <h2 class="banner-title">Cloud & Cyber – When You’re Ready</h2>
                                 <p class="banner-text">We’re building the foundation for tomorrow’s security and
                                     scalability – so you can grow without limits.</p>
                                 <div class="banner-btn-area">
