@@ -70,29 +70,54 @@
                         </div>
                         <nav class="legal-toc-nav">
                             <ul>
-                                <li><a href="#intro" @click.prevent="scrollTo('intro')" :class="active === 'intro' ? 'active' : ''">1. Introduction</a></li>
-                                <li><a href="#definitions" @click.prevent="scrollTo('definitions')" :class="active === 'definitions' ? 'active' : ''">2. Definitions</a></li>
-                                <li><a href="#eligibility" @click.prevent="scrollTo('eligibility')" :class="active === 'eligibility' ? 'active' : ''">3. Eligibility</a></li>
-                                <li><a href="#accounts" @click.prevent="scrollTo('accounts')" :class="active === 'accounts' ? 'active' : ''">4. Accounts & Security</a></li>
-                                <li><a href="#use" @click.prevent="scrollTo('use')" :class="active === 'use' ? 'active' : ''">5. Acceptable Use</a></li>
-                                <li><a href="#ai" @click.prevent="scrollTo('ai')" :class="active === 'ai' ? 'active' : ''">6. AI Chat Assistant</a></li>
-                                <li><a href="#messenger" @click.prevent="scrollTo('messenger')" :class="active === 'messenger' ? 'active' : ''">7. Messenger & Comments</a></li>
-                                <li><a href="#ip" @click.prevent="scrollTo('ip')" :class="active === 'ip' ? 'active' : ''">8. Intellectual Property</a></li>
-                                <li><a href="#ugc" @click.prevent="scrollTo('ugc')" :class="active === 'ugc' ? 'active' : ''">9. User Content</a></li>
-                                <li><a href="#recruitment" @click.prevent="scrollTo('recruitment')" :class="active === 'recruitment' ? 'active' : ''">10. Recruitment</a></li>
-                                <li><a href="#payments" @click.prevent="scrollTo('payments')" :class="active === 'payments' ? 'active' : ''">11. Payments (Paystack)</a></li>
-                                <li><a href="#refunds" @click.prevent="scrollTo('refunds')" :class="active === 'refunds' ? 'active' : ''">12. Refunds</a></li>
-                                <li><a href="#sla" @click.prevent="scrollTo('sla')" :class="active === 'sla' ? 'active' : ''">13. Service Availability</a></li>
-                                <li><a href="#thirdparty" @click.prevent="scrollTo('thirdparty')" :class="active === 'thirdparty' ? 'active' : ''">14. Third-Party Services</a></li>
-                                <li><a href="#confidentiality" @click.prevent="scrollTo('confidentiality')" :class="active === 'confidentiality' ? 'active' : ''">15. Confidentiality</a></li>
-                                <li><a href="#warranties" @click.prevent="scrollTo('warranties')" :class="active === 'warranties' ? 'active' : ''">16. Warranties</a></li>
-                                <li><a href="#liability" @click.prevent="scrollTo('liability')" :class="active === 'liability' ? 'active' : ''">17. Liability</a></li>
-                                <li><a href="#indemnity" @click.prevent="scrollTo('indemnity')" :class="active === 'indemnity' ? 'active' : ''">18. Indemnification</a></li>
-                                <li><a href="#termination" @click.prevent="scrollTo('termination')" :class="active === 'termination' ? 'active' : ''">19. Termination</a></li>
-                                <li><a href="#law" @click.prevent="scrollTo('law')" :class="active === 'law' ? 'active' : ''">20. Governing Law</a></li>
-                                <li><a href="#disputes" @click.prevent="scrollTo('disputes')" :class="active === 'disputes' ? 'active' : ''">21. Disputes</a></li>
-                                <li><a href="#changes" @click.prevent="scrollTo('changes')" :class="active === 'changes' ? 'active' : ''">22. Changes</a></li>
-                                <li><a href="#contact" @click.prevent="scrollTo('contact')" :class="active === 'contact' ? 'active' : ''">23. Contact</a></li>
+                                <li><a href="#intro" @click.prevent="scrollTo('intro')"
+                                        :class="active === 'intro' ? 'active' : ''">1. Introduction</a></li>
+                                <li><a href="#definitions" @click.prevent="scrollTo('definitions')"
+                                        :class="active === 'definitions' ? 'active' : ''">2. Definitions</a></li>
+                                <li><a href="#eligibility" @click.prevent="scrollTo('eligibility')"
+                                        :class="active === 'eligibility' ? 'active' : ''">3. Eligibility</a></li>
+                                <li><a href="#accounts" @click.prevent="scrollTo('accounts')"
+                                        :class="active === 'accounts' ? 'active' : ''">4. Accounts & Security</a></li>
+                                <li><a href="#use" @click.prevent="scrollTo('use')"
+                                        :class="active === 'use' ? 'active' : ''">5. Acceptable Use</a></li>
+                                <li><a href="#ai" @click.prevent="scrollTo('ai')"
+                                        :class="active === 'ai' ? 'active' : ''">6. AI Chat Assistant</a></li>
+                                <li><a href="#messenger" @click.prevent="scrollTo('messenger')"
+                                        :class="active === 'messenger' ? 'active' : ''">7. Messenger & Comments</a></li>
+                                <li><a href="#ip" @click.prevent="scrollTo('ip')"
+                                        :class="active === 'ip' ? 'active' : ''">8. Intellectual Property</a></li>
+                                <li><a href="#ugc" @click.prevent="scrollTo('ugc')"
+                                        :class="active === 'ugc' ? 'active' : ''">9. User Content</a></li>
+                                <li><a href="#recruitment" @click.prevent="scrollTo('recruitment')"
+                                        :class="active === 'recruitment' ? 'active' : ''">10. Recruitment</a></li>
+                                <li><a href="#payments" @click.prevent="scrollTo('payments')"
+                                        :class="active === 'payments' ? 'active' : ''">11. Payments (Paystack)</a></li>
+                                <li><a href="#refunds" @click.prevent="scrollTo('refunds')"
+                                        :class="active === 'refunds' ? 'active' : ''">12. Refunds</a></li>
+                                <li><a href="#sla" @click.prevent="scrollTo('sla')"
+                                        :class="active === 'sla' ? 'active' : ''">13. Service Availability</a></li>
+                                <li><a href="#thirdparty" @click.prevent="scrollTo('thirdparty')"
+                                        :class="active === 'thirdparty' ? 'active' : ''">14. Third-Party Services</a>
+                                </li>
+                                <li><a href="#confidentiality" @click.prevent="scrollTo('confidentiality')"
+                                        :class="active === 'confidentiality' ? 'active' : ''">15. Confidentiality</a>
+                                </li>
+                                <li><a href="#warranties" @click.prevent="scrollTo('warranties')"
+                                        :class="active === 'warranties' ? 'active' : ''">16. Warranties</a></li>
+                                <li><a href="#liability" @click.prevent="scrollTo('liability')"
+                                        :class="active === 'liability' ? 'active' : ''">17. Liability</a></li>
+                                <li><a href="#indemnity" @click.prevent="scrollTo('indemnity')"
+                                        :class="active === 'indemnity' ? 'active' : ''">18. Indemnification</a></li>
+                                <li><a href="#termination" @click.prevent="scrollTo('termination')"
+                                        :class="active === 'termination' ? 'active' : ''">19. Termination</a></li>
+                                <li><a href="#law" @click.prevent="scrollTo('law')"
+                                        :class="active === 'law' ? 'active' : ''">20. Governing Law</a></li>
+                                <li><a href="#disputes" @click.prevent="scrollTo('disputes')"
+                                        :class="active === 'disputes' ? 'active' : ''">21. Disputes</a></li>
+                                <li><a href="#changes" @click.prevent="scrollTo('changes')"
+                                        :class="active === 'changes' ? 'active' : ''">22. Changes</a></li>
+                                <li><a href="#contact" @click.prevent="scrollTo('contact')"
+                                        :class="active === 'contact' ? 'active' : ''">23. Contact</a></li>
                             </ul>
                         </nav>
                         <div class="legal-toc-footer">
@@ -114,29 +139,53 @@
                         </div>
                         <nav class="legal-toc-nav">
                             <ul>
-                                <li><a href="#intro" @click.prevent="scrollTo('intro'); toggleToc()">1. Introduction</a></li>
-                                <li><a href="#definitions" @click.prevent="scrollTo('definitions'); toggleToc()">2. Definitions</a></li>
-                                <li><a href="#eligibility" @click.prevent="scrollTo('eligibility'); toggleToc()">3. Eligibility</a></li>
-                                <li><a href="#accounts" @click.prevent="scrollTo('accounts'); toggleToc()">4. Accounts & Security</a></li>
-                                <li><a href="#use" @click.prevent="scrollTo('use'); toggleToc()">5. Acceptable Use</a></li>
-                                <li><a href="#ai" @click.prevent="scrollTo('ai'); toggleToc()">6. AI Chat Assistant</a></li>
-                                <li><a href="#messenger" @click.prevent="scrollTo('messenger'); toggleToc()">7. Messenger & Comments</a></li>
-                                <li><a href="#ip" @click.prevent="scrollTo('ip'); toggleToc()">8. Intellectual Property</a></li>
-                                <li><a href="#ugc" @click.prevent="scrollTo('ugc'); toggleToc()">9. User Content</a></li>
-                                <li><a href="#recruitment" @click.prevent="scrollTo('recruitment'); toggleToc()">10. Recruitment</a></li>
-                                <li><a href="#payments" @click.prevent="scrollTo('payments'); toggleToc()">11. Payments (Paystack)</a></li>
-                                <li><a href="#refunds" @click.prevent="scrollTo('refunds'); toggleToc()">12. Refunds</a></li>
-                                <li><a href="#sla" @click.prevent="scrollTo('sla'); toggleToc()">13. Service Availability</a></li>
-                                <li><a href="#thirdparty" @click.prevent="scrollTo('thirdparty'); toggleToc()">14. Third-Party Services</a></li>
-                                <li><a href="#confidentiality" @click.prevent="scrollTo('confidentiality'); toggleToc()">15. Confidentiality</a></li>
-                                <li><a href="#warranties" @click.prevent="scrollTo('warranties'); toggleToc()">16. Warranties</a></li>
-                                <li><a href="#liability" @click.prevent="scrollTo('liability'); toggleToc()">17. Liability</a></li>
-                                <li><a href="#indemnity" @click.prevent="scrollTo('indemnity'); toggleToc()">18. Indemnification</a></li>
-                                <li><a href="#termination" @click.prevent="scrollTo('termination'); toggleToc()">19. Termination</a></li>
-                                <li><a href="#law" @click.prevent="scrollTo('law'); toggleToc()">20. Governing Law</a></li>
-                                <li><a href="#disputes" @click.prevent="scrollTo('disputes'); toggleToc()">21. Disputes</a></li>
-                                <li><a href="#changes" @click.prevent="scrollTo('changes'); toggleToc()">22. Changes</a></li>
-                                <li><a href="#contact" @click.prevent="scrollTo('contact'); toggleToc()">23. Contact</a></li>
+                                <li><a href="#intro" @click.prevent="scrollTo('intro'); toggleToc()">1. Introduction</a>
+                                </li>
+                                <li><a href="#definitions" @click.prevent="scrollTo('definitions'); toggleToc()">2.
+                                        Definitions</a></li>
+                                <li><a href="#eligibility" @click.prevent="scrollTo('eligibility'); toggleToc()">3.
+                                        Eligibility</a></li>
+                                <li><a href="#accounts" @click.prevent="scrollTo('accounts'); toggleToc()">4. Accounts &
+                                        Security</a></li>
+                                <li><a href="#use" @click.prevent="scrollTo('use'); toggleToc()">5. Acceptable Use</a>
+                                </li>
+                                <li><a href="#ai" @click.prevent="scrollTo('ai'); toggleToc()">6. AI Chat Assistant</a>
+                                </li>
+                                <li><a href="#messenger" @click.prevent="scrollTo('messenger'); toggleToc()">7.
+                                        Messenger & Comments</a></li>
+                                <li><a href="#ip" @click.prevent="scrollTo('ip'); toggleToc()">8. Intellectual
+                                        Property</a></li>
+                                <li><a href="#ugc" @click.prevent="scrollTo('ugc'); toggleToc()">9. User Content</a>
+                                </li>
+                                <li><a href="#recruitment" @click.prevent="scrollTo('recruitment'); toggleToc()">10.
+                                        Recruitment</a></li>
+                                <li><a href="#payments" @click.prevent="scrollTo('payments'); toggleToc()">11. Payments
+                                        (Paystack)</a></li>
+                                <li><a href="#refunds" @click.prevent="scrollTo('refunds'); toggleToc()">12. Refunds</a>
+                                </li>
+                                <li><a href="#sla" @click.prevent="scrollTo('sla'); toggleToc()">13. Service
+                                        Availability</a></li>
+                                <li><a href="#thirdparty" @click.prevent="scrollTo('thirdparty'); toggleToc()">14.
+                                        Third-Party Services</a></li>
+                                <li><a href="#confidentiality"
+                                        @click.prevent="scrollTo('confidentiality'); toggleToc()">15.
+                                        Confidentiality</a></li>
+                                <li><a href="#warranties" @click.prevent="scrollTo('warranties'); toggleToc()">16.
+                                        Warranties</a></li>
+                                <li><a href="#liability" @click.prevent="scrollTo('liability'); toggleToc()">17.
+                                        Liability</a></li>
+                                <li><a href="#indemnity" @click.prevent="scrollTo('indemnity'); toggleToc()">18.
+                                        Indemnification</a></li>
+                                <li><a href="#termination" @click.prevent="scrollTo('termination'); toggleToc()">19.
+                                        Termination</a></li>
+                                <li><a href="#law" @click.prevent="scrollTo('law'); toggleToc()">20. Governing Law</a>
+                                </li>
+                                <li><a href="#disputes" @click.prevent="scrollTo('disputes'); toggleToc()">21.
+                                        Disputes</a></li>
+                                <li><a href="#changes" @click.prevent="scrollTo('changes'); toggleToc()">22. Changes</a>
+                                </li>
+                                <li><a href="#contact" @click.prevent="scrollTo('contact'); toggleToc()">23. Contact</a>
+                                </li>
                             </ul>
                         </nav>
                     </div>
@@ -286,9 +335,11 @@
                             <div class="legal-highlight">
                                 <i class="fal fa-exclamation-triangle"></i>
                                 <span>AI-generated responses may occasionally be incomplete, out of date, or incorrect.
-                                    Do <strong>not</strong> rely on Sphere for legal, financial, medical, or professional
+                                    Do <strong>not</strong> rely on Sphere for legal, financial, medical, or
+                                    professional
                                     advice, and do not treat any quote, timeline, or availability mentioned by Sphere
-                                    as binding. Only a signed agreement with Polysphere Tech creates a contract.</span>
+                                    as binding. Only a signed agreement with Polysphere Tech Ltd creates a
+                                    contract.</span>
                             </div>
 
                             <h6 class="legal-subhead">C. Acceptable use of the assistant</h6>
@@ -309,7 +360,8 @@
                                     up. This is covered in more detail in our <a href="{{ route('privacy') }}"
                                         wire:navigate.hover>Privacy Policy</a>.</li>
                                 <li>You can always request that we delete this information by emailing
-                                    <a href="mailto:contact@polyspheretech.com">contact@polyspheretech.com</a>.</li>
+                                    <a href="mailto:contact@polyspheretech.com">contact@polyspheretech.com</a>.
+                                </li>
                             </ul>
 
                             <h6 class="legal-subhead">E. Availability</h6>
@@ -350,6 +402,8 @@
                                 Services strictly for their intended purpose. You may <strong>not</strong> copy, modify,
                                 distribute, reverse-engineer, or create derivative works without express written
                                 permission.</p>
+                            <p>Ownership of work created for a Client is governed by the written agreement
+                                between that Client and Polysphere Tech Ltd.</p>
                         </section>
 
                         {{-- 9 --}}
@@ -357,7 +411,8 @@
                             <div class="legal-section-number">09</div>
                             <h2>User-Generated Content</h2>
                             <p>You retain ownership of any Content you submit to the Services (such as blog comments,
-                                chat messages, Messenger messages, uploaded files, or job-application material). However,
+                                chat messages, Messenger messages, uploaded files, or job-application material).
+                                However,
                                 by submitting Content, you grant us a worldwide, royalty-free, non-exclusive license to
                                 store, display, and process that Content as necessary to operate the Services.</p>
                             <p>You represent and warrant that you own or have the necessary rights to any Content you
@@ -373,18 +428,20 @@
                             <p>If you apply for a role through our careers portal, you additionally agree that:</p>
                             <ul>
                                 <li>The information you provide in your application is accurate and complete;</li>
-                                <li>You will not submit fraudulent, plagiarised, or misleading application material;</li>
+                                <li>You will not submit fraudulent, plagiarised, or misleading application material;
+                                </li>
                                 <li>You consent to us contacting your listed references if you progress through the
                                     recruitment process;</li>
                                 <li>Your application may be reviewed by multiple members of our hiring team;</li>
                                 <li>We may retain your application for a limited period as described in our
-                                    <a href="{{ route('privacy') }}" wire:navigate.hover>Privacy Policy</a>;</li>
+                                    <a href="{{ route('privacy') }}" wire:navigate.hover>Privacy Policy</a>;
+                                </li>
                                 <li>Submitting an application does not create an employment relationship or any
                                     obligation on our part to offer you a role;</li>
                                 <li>Any offer of employment is subject to a separate employment agreement and, where
                                     applicable, a satisfactory background check.</li>
                             </ul>
-                            <p><strong>No fees:</strong> Polysphere Tech never charges applicants any fee to apply,
+                            <p><strong>No fees:</strong> Polysphere Tech Ltd never charges applicants any fee to apply,
                                 interview, or be considered for a role. Please report any third party that claims
                                 otherwise.</p>
                         </section>
@@ -399,7 +456,7 @@
                             <p>By making a payment, you agree to Paystack's <a href="https://paystack.com/terms"
                                     target="_blank" rel="noopener">Terms of Service</a> and acknowledge that:</p>
                             <ul>
-                                <li>Polysphere Tech does <strong>not</strong> store, process, or have access to your
+                                <li>Polysphere Tech Ltd does <strong>not</strong> store, process, or have access to your
                                     full card details;</li>
                                 <li>All card data is handled exclusively by Paystack in compliance with PCI-DSS;</li>
                                 <li>We accept payment via card, bank transfer, USSD, and mobile money as supported by
@@ -439,9 +496,8 @@
                         <section id="sla" class="legal-section-block">
                             <div class="legal-section-number">13</div>
                             <h2>Service Availability</h2>
-                            <p>We strive to maintain <strong>99.5% uptime</strong> for our hosted Services, excluding
-                                scheduled maintenance, force majeure events, or third-party outages. However, we do not
-                                guarantee uninterrupted or error-free operation.</p>
+                            <p>We aim to keep our hosted Services available, but we do not guarantee uninterrupted
+                                or error-free operation. Any service levels will be set out in a separate written agreement.</p>
                             <p>Scheduled maintenance will be communicated in advance where possible. Emergency
                                 maintenance may occur without notice.</p>
                         </section>
@@ -499,7 +555,8 @@
                         <section id="liability" class="legal-section-block">
                             <div class="legal-section-number">17</div>
                             <h2>Limitation of Liability</h2>
-                            <p>To the maximum extent permitted by Ghanaian law, Polysphere Tech shall <strong>not</strong>
+                            <p>To the maximum extent permitted by Ghanaian law, Polysphere Tech Ltd shall
+                                <strong>not</strong>
                                 be liable for any indirect, incidental, special, consequential, or punitive damages,
                                 including loss of profits, data, or goodwill, arising out of or related to your use of
                                 the Services or reliance on any AI-generated response.</p>
@@ -541,7 +598,8 @@
                             <h2>Governing Law</h2>
                             <p>These Terms shall be governed by and construed in accordance with the laws of the
                                 <strong>Republic of Ghana</strong>, without regard to its conflict of law principles.
-                                This includes, but is not limited to:</p>
+                                This includes, but is not limited to:
+                            </p>
                             <ul>
                                 <li>Companies Act, 2019 (Act 992)</li>
                                 <li>Data Protection Act, 2012 (Act 843)</li>
@@ -617,8 +675,8 @@
 </div>
 
 {{-- ═══════════════════════════════════════════════════════════════════════
-    Shared Styles for Legal Pages — responsive, mobile-first
-    ═══════════════════════════════════════════════════════════════════════ --}}
+Shared Styles for Legal Pages — responsive, mobile-first
+═══════════════════════════════════════════════════════════════════════ --}}
 <style>
     /* ─── Reading Progress Bar ─── */
     .legal-progress {
