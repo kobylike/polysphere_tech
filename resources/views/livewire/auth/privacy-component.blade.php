@@ -75,7 +75,6 @@
                                 <li><a href="#controller" @click.prevent="scrollTo('controller')"
                                         :class="active === 'controller' ? 'active' : ''">2. Data Controller</a></li>
                                 <li><a href="#collect" @click.prevent="scrollTo('collect')"
-                                        @click.prevent="scrollTo('collect')"
                                         :class="active === 'collect' ? 'active' : ''">3. Data We Collect</a></li>
                                 <li><a href="#how" @click.prevent="scrollTo('how')"
                                         :class="active === 'how' ? 'active' : ''">4. How We Collect</a></li>
@@ -115,7 +114,7 @@
                                 <li><a href="#changes" @click.prevent="scrollTo('changes')"
                                         :class="active === 'changes' ? 'active' : ''">20. Changes</a></li>
                                 <li><a href="#contact" @click.prevent="scrollTo('contact')"
-                                        :class="active === 'contact' ? 'active' : ''">21. Contact / DPO</a></li>
+                                        :class="active === 'contact' ? 'active' : ''">21. Privacy Contact</a></li>
                             </ul>
                         </nav>
                         <div class="legal-toc-footer">
@@ -177,8 +176,7 @@
                                         Notification</a></li>
                                 <li><a href="#changes" @click.prevent="scrollTo('changes'); toggleToc()">20. Changes</a>
                                 </li>
-                                <li><a href="#contact" @click.prevent="scrollTo('contact'); toggleToc()">21. Contact /
-                                        DPO</a></li>
+                                <li><a href="#contact" @click.prevent="scrollTo('contact'); toggleToc()">21. Privacy Contact</a></li>
                             </ul>
                         </nav>
                     </div>
@@ -193,7 +191,8 @@
                             <div class="legal-notice-icon"><i class="fal fa-shield-alt"></i></div>
                             <div>
                                 <strong>Your Privacy Matters</strong>
-                                <p class="mb-0">This Privacy Policy explains how Polysphere Tech collects, uses, stores,
+                                <p class="mb-0">This Privacy Policy explains how Polysphere Tech Ltd collects, uses,
+                                    stores,
                                     and protects your personal data across our website, applications, AI chat
                                     assistant, careers portal, and client platforms, in accordance with the
                                     <strong>Ghana Data Protection Act, 2012 (Act 843)</strong>.
@@ -205,7 +204,8 @@
                         <section id="intro" class="legal-section-block">
                             <div class="legal-section-number">01</div>
                             <h2>Introduction</h2>
-                            <p>Polysphere Tech ("we", "us", "our") is committed to protecting your privacy. This Privacy
+                            <p>Polysphere Tech Ltd ("we", "us", "our") is committed to protecting your privacy. This
+                                Privacy
                                 Policy explains what personal data we collect, why we collect it, how we use it, how
                                 long
                                 we keep it, who we share it with, and your rights over it.</p>
@@ -223,7 +223,7 @@
                             <h2>Data Controller</h2>
                             <p>The <strong>Data Controller</strong> responsible for your personal data is:</p>
                             <div class="legal-info-card">
-                                <h6>Polysphere Tech</h6>
+                                <h6>Polysphere Tech Ltd</h6>
                                 <ul>
                                     <li><i class="fal fa-map-marker-alt"></i> Accra, Ghana</li>
                                     <li><i class="fal fa-envelope"></i>
@@ -233,7 +233,7 @@
                                     </li>
                                 </ul>
                             </div>
-                            <p>Polysphere Tech is committed to complying with the <strong>Ghana Data Protection Act,
+                            <p>Polysphere Tech Ltd is committed to complying with the <strong>Ghana Data Protection Act,
                                     2012 (Act 843)</strong>. We are currently in the process of completing our formal
                                 registration with the <strong>Data Protection Commission of Ghana</strong> as a Data
                                 Controller.</p>
@@ -368,7 +368,7 @@
                                     records, employment law, court orders).</li>
                                 <li><strong>Vital Interests:</strong> To protect someone's life or safety (e.g., in
                                     an emergency involving an employee).</li>
-                                <li><strong>Public Interest:</strong> For tasks carried out in the public interest.</li>
+                                
                                 <li><strong>Legitimate Interests:</strong> For fraud prevention, security, improving
                                     our Services, and responding to enquiries, provided these do not override your
                                     rights.</li>
@@ -524,8 +524,7 @@
                         <section id="thirdparty" class="legal-section-block">
                             <div class="legal-section-number">10</div>
                             <h2>Third-Party Data Processors</h2>
-                            <p>We share your data with the following trusted processors, each bound by data protection
-                                agreements:</p>
+                            <p>We use the following service providers to operate our Services:</p>
 
                             <div class="legal-table-wrap">
                                 <table class="legal-table">
@@ -591,8 +590,7 @@
                                 </table>
                             </div>
 
-                            <p class="mt-3">We do not share more data than is necessary for each service, and each
-                                provider is contractually required to protect your information.</p>
+                            <p class="mt-3">We aim to share only the data needed for each service.</p>
                         </section>
 
                         {{-- 11 --}}
@@ -617,14 +615,8 @@
                         <section id="transfers" class="legal-section-block">
                             <div class="legal-section-number">12</div>
                             <h2>International Data Transfers</h2>
-                            <p>Some of our processors (e.g., Google, Paystack, Sentry, Pusher) may store data outside
-                                Ghana. When we transfer personal data internationally, we ensure appropriate safeguards
-                                are in place, including:</p>
-                            <ul>
-                                <li>Standard Contractual Clauses approved by the Data Protection Commission;</li>
-                                <li>Verification that the recipient country provides adequate protection;</li>
-                                <li>Explicit consent from you where required.</li>
-                            </ul>
+                            <p>Some of our service providers (e.g., Google, Paystack, Sentry, Pusher) may process
+                                or store data outside Ghana. Contact us if you would like more information.</p>
                         </section>
 
                         {{-- 13 --}}
@@ -771,9 +763,9 @@
                         {{-- 21 --}}
                         <section id="contact" class="legal-section-block">
                             <div class="legal-section-number">21</div>
-                            <h2>Contact & Data Protection Officer</h2>
+                            <h2>Privacy Contact</h2>
                             <div class="legal-info-card">
-                                <h6>Data Protection Officer (DPO)</h6>
+                                <h6>Privacy Contact</h6>
                                 <ul>
                                     <li><i class="fal fa-map-marker-alt"></i> Accra, Ghana</li>
                                     <li><i class="fal fa-envelope"></i>
@@ -795,7 +787,7 @@
                                 <strong>Last Updated:</strong> {{ $lastUpdated }} · <strong>Version:</strong>
                                 {{ $version }}
                             </div>
-                            <div class="mt-2">© {{ date('Y') }} Polysphere Tech. All rights reserved.</div>
+                            <div class="mt-2">© {{ date('Y') }} Polysphere Tech Ltd . All rights reserved.</div>
                         </div>
 
                     </article>
