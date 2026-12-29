@@ -176,7 +176,8 @@
                                         Notification</a></li>
                                 <li><a href="#changes" @click.prevent="scrollTo('changes'); toggleToc()">20. Changes</a>
                                 </li>
-                                <li><a href="#contact" @click.prevent="scrollTo('contact'); toggleToc()">21. Privacy Contact</a></li>
+                                <li><a href="#contact" @click.prevent="scrollTo('contact'); toggleToc()">21. Privacy
+                                        Contact</a></li>
                             </ul>
                         </nav>
                     </div>
@@ -368,7 +369,7 @@
                                     records, employment law, court orders).</li>
                                 <li><strong>Vital Interests:</strong> To protect someone's life or safety (e.g., in
                                     an emergency involving an employee).</li>
-                                
+
                                 <li><strong>Legitimate Interests:</strong> For fraud prevention, security, improving
                                     our Services, and responding to enquiries, provided these do not override your
                                     rights.</li>
